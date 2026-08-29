@@ -1,0 +1,1012 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JayaMotor - Rental Motor Terpercaya</title>
+    <meta
+      name="description"
+      content="Sewa motor mudah dan terpercaya di JayaMotor. Pilihan motor lengkap dengan harga terjangkau dan proses booking yang cepat."
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                dark: "#0f172a",
+                card: "#1e293b",
+                accent: "#f59e0b",
+                accentHover: "#d97706",
+                light: "#f8fafc",
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-amber-500 selection:text-white"
+  >
+    <header
+      id="navbar"
+      class="fixed top-0 left-0 w-full z-40 transition-all duration-300 bg-white/90 backdrop-blur-md border-b border-slate-200"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+          <a
+            href="#home"
+            class="flex items-center gap-2 text-2xl font-extrabold tracking-tight text-slate-900"
+          >
+            <div
+              class=""
+            >
+              <img src="https://img.pikbest.com/png-images/20241201/bold-motorcycle-logo-with-sleek-design_11152309.png!bw800" alt="" class="w-10 h-auto">
+            </div>
+            <span>Jaya<span class="text-amber-500">Motor</span></span>
+          </a>
+
+          <nav
+            class="hidden md:flex items-center gap-8 font-semibold text-sm text-slate-600"
+          >
+            <a href="#home" class="hover:text-amber-500 transition-colors"
+              >Home</a
+            >
+            <a href="#tentang" class="hover:text-amber-500 transition-colors"
+              >Tentang Kami</a
+            >
+            <a href="#layanan" class="hover:text-amber-500 transition-colors"
+              >Layanan</a
+            >
+            <a href="#testimoni" class="hover:text-amber-500 transition-colors"
+              >Testimoni</a
+            >
+            <a href="#faq" class="hover:text-amber-500 transition-colors"
+              >FAQ</a
+            >
+            <a href="#kontak" class="hover:text-amber-500 transition-colors"
+              >Kontak</a
+            >
+          </nav>
+
+          <div class="hidden md:flex items-center">
+            <button
+              onclick="openBookingModal()"
+              class="bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-6 py-2.5 rounded-full shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 active:translate-y-0 text-sm"
+            >
+              Sewa Sekarang
+            </button>
+          </div>
+
+          <div class="flex md:hidden">
+            <button
+              id="mobile-menu-btn"
+              type="button"
+              aria-label="Buka Menu"
+              class="text-slate-700 hover:text-amber-500 p-2 focus:outline-none"
+            >
+              <i id="hamburger-icon" data-lucide="menu" class="w-7 h-7"></i>
+              <i id="close-icon" data-lucide="x" class="w-7 h-7 hidden"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div
+      id="mobile-overlay"
+      class="fixed inset-0 bg-slate-950/70 z-40 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300"
+    ></div>
+
+    <aside
+      id="mobile-drawer"
+      class="fixed top-0 left-0 bottom-0 w-72 max-w-[80vw] bg-slate-900 text-white z-50 -translate-x-full transition-transform duration-300 ease-in-out shadow-2xl flex flex-col justify-between"
+    >
+      <div class="p-6">
+        <div
+          class="flex items-center justify-between border-b border-slate-800 pb-6 mb-6"
+        >
+          <a href="#home" class="flex items-center gap-2 text-xl font-bold">
+            <div class="">
+              <img src="https://img.pikbest.com/png-images/20241201/bold-motorcycle-logo-with-sleek-design_11152309.png!bw800" alt="" class="w-10 h-auto">
+            </div>
+            <span class="text-white"
+              >Jaya<span class="text-amber-500">Motor</span></span
+            >
+          </a>
+        </div>
+        <nav class="flex flex-col gap-4 text-slate-300 font-medium">
+          <a
+            href="#home"
+            class="mobile-nav-link py-2 border-b border-slate-800 hover:text-amber-400"
+            >Home</a
+          >
+          <a
+            href="#tentang"
+            class="mobile-nav-link py-2 border-b border-slate-800 hover:text-amber-400"
+            >Tentang Kami</a
+          >
+          <a
+            href="#layanan"
+            class="mobile-nav-link py-2 border-b border-slate-800 hover:text-amber-400"
+            >Layanan</a
+          >
+          <a
+            href="#testimoni"
+            class="mobile-nav-link py-2 border-b border-slate-800 hover:text-amber-400"
+            >Testimoni</a
+          >
+          <a
+            href="#faq"
+            class="mobile-nav-link py-2 border-b border-slate-800 hover:text-amber-400"
+            >FAQ</a
+          >
+          <a
+            href="#kontak"
+            class="mobile-nav-link py-2 border-b border-slate-800 hover:text-amber-400"
+            >Kontak</a
+          >
+        </nav>
+      </div>
+      <div class="p-6 border-t border-slate-800">
+        <button
+          onclick="openBookingModal()"
+          class="w-full bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold py-3 rounded-xl shadow transition text-center"
+        >
+          Sewa Sekarang
+        </button>
+      </div>
+    </aside>
+
+    <!-- hero -->
+    <section
+      id="home"
+      class="pt-32 pb-20 md:pt-25 md:pb-28 bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900 text-white relative overflow-hidden"
+    >
+      <div
+        class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-amber-500/10 rounded-full blur-3xl pointer-events-none"
+      ></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+            <h1
+              class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight"
+            >
+              Sewa Motor Mudah untuk Setiap Perjalanan
+            </h1>
+
+            <p
+              class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed"
+            >
+              Temukan motor yang nyaman, terawat, dan siap menemani
+              perjalananmu. Proses mudah, cepat, dan tanpa ribet.
+            </p>
+
+            <div
+              class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2"
+            >
+              <button
+                onclick="openBookingModal()"
+                class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-extrabold px-8 py-4 rounded-xl shadow-lg hover:shadow-amber-500/20 transition transform hover:-translate-y-0.5 text-center"
+              >
+                SEWA SEKARANG
+              </button>
+              <a
+                href="#layanan"
+                class="bg-slate-800 hover:bg-slate-700 text-white font-semibold px-8 py-4 rounded-xl border border-slate-700 transition text-center"
+              >
+                Lihat Motor
+              </a>
+            </div>
+
+            <div
+              class="bg-slate-800/90 border border-slate-700 p-4 sm:p-6 rounded-2xl shadow-2xl mt-8"
+            >
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                  <label
+                    class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2"
+                    >Tipe Motor</label
+                  >
+                  <select
+                    id="hero-filter-type"
+                    class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-amber-500"
+                  >
+                    <option value="all">Semua Tipe</option>
+                    <option value="matematik">Matic</option>
+                    <option value="manual">Manual</option>
+                  </select>
+                </div>
+                <div>
+                  <label
+                    class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2"
+                    >Kategori</label
+                  >
+                  <select
+                    id="hero-filter-cat"
+                    class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-amber-500"
+                  >
+                    <option value="all">Semua Kategori</option>
+                    <option value="Populer">Populer</option>
+                    <option value="NMAX">NMAX</option>
+                    <option value="Vario">Vario</option>
+                    <option value="Scoopy">Scoopy</option>
+                    <option value="Beat">Beat</option>
+                  </select>
+                </div>
+                <div class="flex items-end">
+                  <button
+                    onclick="applyHeroFilter()"
+                    class="w-full bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold py-2 px-4 rounded-lg transition flex items-center justify-center gap-2"
+                  >
+                    <i data-lucide="search" class="w-4 h-4"></i> Cari Motor
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 relative">
+            <div
+              class="relative rounded-3xl overflow-hidden border border-slate-700/60 shadow-2xl group"
+            >
+              <img
+                src="https://i.pinimg.com/1200x/35/4d/20/354d20d10c1c8b714e4c4dd257d77fb5.jpg"
+                alt="Motor Rental JayaMotor"
+                class="w-full h-[380px] sm:h-[450px] object-cover group-hover:scale-105 transition duration-700"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-80"
+              ></div>
+              <div
+                class="absolute bottom-6 left-6 right-6 p-4 bg-slate-900/80 backdrop-blur-md rounded-2xl border border-slate-700"
+              >
+                <div class="flex items-center gap-3">
+                  <div class="p-3 bg-amber-500/20 rounded-xl text-amber-400">
+                    <i data-lucide="shield-check" class="w-6 h-6"></i>
+                  </div>
+                  <div>
+                    <div class="font-bold text-sm text-white">
+                      Helm & Jas Hujan Gratis
+                    </div>
+                    <div class="text-xs text-slate-400">
+                      Lengkap dengan sanitasi higienis
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-12 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div
+            class="flex flex-col items-center sm:items-start text-center sm:text-left p-4 rounded-xl hover:bg-slate-50 transition"
+          >
+            <div
+              class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center mb-3"
+            >
+              <i data-lucide="wrench" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-bold text-slate-900 mb-1">Motor Terawat</h3>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Semua motor rutin diperiksa dan dirawat secara berkala.
+            </p>
+          </div>
+
+          <div
+            class="flex flex-col items-center sm:items-start text-center sm:text-left p-4 rounded-xl hover:bg-slate-50 transition"
+          >
+            <div
+              class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center mb-3"
+            >
+              <i data-lucide="tag" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-bold text-slate-900 mb-1">Harga Terjangkau</h3>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Pilihan harga hemat yang sesuai kebutuhan perjalananmu.
+            </p>
+          </div>
+
+          <div
+            class="flex flex-col items-center sm:items-start text-center sm:text-left p-4 rounded-xl hover:bg-slate-50 transition"
+          >
+            <div
+              class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center mb-3"
+            >
+              <i data-lucide="zap" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-bold text-slate-900 mb-1">Proses Cepat</h3>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Booking motor dengan syarat fleksibel, praktis, dan cepat.
+            </p>
+          </div>
+
+          <div
+            class="flex flex-col items-center sm:items-start text-center sm:text-left p-4 rounded-xl hover:bg-slate-50 transition"
+          >
+            <div
+              class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center mb-3"
+            >
+              <i data-lucide="smile" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-bold text-slate-900 mb-1">Pelayanan Ramah</h3>
+            <p class="text-xs sm:text-sm text-slate-600">
+              Tim ramah yang siap membantu setiap kebutuhan perjalananmu.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- about -->
+    <section id="tentang" class="py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-6">
+              Partner Perjalanan Anda
+            </h2>
+            <p class="text-slate-600 leading-relaxed mb-6">
+              JayaMotor adalah penyedia jasa rental armada sepeda motor
+              terpercaya yang mengedepankan keamanan, kenyamanan, serta kondisi
+              unit berkinerja prima. Kami hadir memberikan solusi mobilitas yang
+              hemat dan efisien untuk perjalanan wisata, bisnis, maupun
+              keperluan pribadi Anda.
+            </p>
+            <p class="text-slate-600 leading-relaxed mb-8">
+              Seluruh kendaraan kami selalu melalui inspeksi rutin sebelum
+              diserahkan kepada pelanggan, serta dilengkapi dengan fasilitas
+              seperti 2 buah helm berstandar SNI dan jas hujan secara gratis.
+            </p>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+              <div
+                class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm"
+              >
+                <div class="text-2xl font-black text-amber-500 mb-1">10+</div>
+                <div class="text-xs font-semibold text-slate-600">
+                  Pilihan Motor
+                </div>
+              </div>
+              <div
+                class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm"
+              >
+                <div class="text-2xl font-black text-amber-500 mb-1">500+</div>
+                <div class="text-xs font-semibold text-slate-600">
+                  Pelanggan
+                </div>
+              </div>
+              <div
+                class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm"
+              >
+                <div class="text-2xl font-black text-amber-500 mb-1">5+</div>
+                <div class="text-xs font-semibold text-slate-600">
+                  Tahun Melayani
+                </div>
+              </div>
+              <div
+                class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm"
+              >
+                <div class="text-2xl font-black text-amber-500 mb-1">24/7</div>
+                <div class="text-xs font-semibold text-slate-600">
+                  CS Support
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative">
+            <div
+              class="aspect-4/3 rounded-3xl overflow-hidden shadow-2xl border border-slate-200"
+            >
+              <img
+                src="https://i.pinimg.com/1200x/5a/9e/60/5a9e60a0dd8b01660bcf53f2227afe32.jpg"
+                alt="Armada JayaMotor"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div
+              class="absolute -bottom-6 -left-6 bg-slate-900 text-white p-6 rounded-2xl hidden sm:block shadow-xl"
+            >
+              <div class="text-amber-500 font-bold text-lg mb-1">
+                Armada Selalu Ready
+              </div>
+              <div class="text-xs text-slate-300">
+                Siap diantar tepat waktu ke lokasi Anda.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- layanan -->
+    <section id="layanan" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4"
+        >
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+              Layanan Rental Motor
+            </h2>
+            <p class="text-slate-600 mt-2">
+              Pilih motor sesuai dengan kebutuhan perjalananmu hari ini.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="flex items-center gap-2 overflow-x-auto pb-4 mb-8 no-scrollbar"
+        >
+          <button
+            onclick="filterCategory('Populer')"
+            class="cat-btn bg-amber-500 text-slate-900 font-bold px-5 py-2.5 rounded-full text-sm whitespace-nowrap transition shadow-sm"
+          >
+            Populer
+          </button>
+          <button
+            onclick="filterCategory('Semua')"
+            class="cat-btn bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-5 py-2.5 rounded-full text-sm whitespace-nowrap transition"
+          >
+            Semua Motor
+          </button>
+          <button
+            onclick="filterCategory('NMAX')"
+            class="cat-btn bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-5 py-2.5 rounded-full text-sm whitespace-nowrap transition"
+          >
+            NMAX
+          </button>
+          <button
+            onclick="filterCategory('PCX')"
+            class="cat-btn bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-5 py-2.5 rounded-full text-sm whitespace-nowrap transition"
+          >
+            PCX
+          </button>
+          <button
+            onclick="filterCategory('Vario')"
+            class="cat-btn bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-5 py-2.5 rounded-full text-sm whitespace-nowrap transition"
+          >
+            Vario
+          </button>
+          <button
+            onclick="filterCategory('Scoopy')"
+            class="cat-btn bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-5 py-2.5 rounded-full text-sm whitespace-nowrap transition"
+          >
+            Scoopy
+          </button>
+          <button
+            onclick="filterCategory('Beat')"
+            class="cat-btn bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-5 py-2.5 rounded-full text-sm whitespace-nowrap transition"
+          >
+            Beat
+          </button>
+          <button
+            onclick="filterCategory('Mio')"
+            class="cat-btn bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-5 py-2.5 rounded-full text-sm whitespace-nowrap transition"
+          >
+            Mio
+          </button>
+          <button
+            onclick="filterCategory('Supra')"
+            class="cat-btn bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold px-5 py-2.5 rounded-full text-sm whitespace-nowrap transition"
+          >
+            Supra
+          </button>
+        </div>
+
+        <div
+          id="motor-grid"
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"
+        ></div>
+      </div>
+    </section>
+
+    <section
+      class="py-16 bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white relative overflow-hidden"
+    >
+      <div
+        class="absolute inset-0 opacity-20 bg-[radial-gradient(#f59e0b_1px,transparent_1px)] [background-size:16px_16px]"
+      ></div>
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10"
+      >
+        <h2 class="text-3xl sm:text-4xl font-extrabold mb-4">
+          Siap Menjelajah?
+        </h2>
+        <p class="text-slate-300 max-w-xl mx-auto mb-8 text-base">
+          Booking motor pilihanmu sekarang dan nikmati perjalanan tanpa ribet
+          dengan fasilitas terbaik dari JayaMotor.
+        </p>
+        <button
+          onclick="openBookingModal()"
+          class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-extrabold px-8 py-4 rounded-full shadow-lg transition transform hover:scale-105"
+        >
+          SEWA SEKARANG
+        </button>
+      </div>
+    </section>
+
+    <section class="py-16 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-md"
+        >
+          <div
+            class="flex flex-col md:flex-row items-center justify-between gap-6"
+          >
+            <div>
+              <div class="flex items-center gap-3 mb-2">
+                <h2 class="text-2xl font-extrabold text-slate-900">
+                  Jam Operasional
+                </h2>
+                <span
+                  id="open-status-badge"
+                  class="px-3 py-1 rounded-full text-xs font-bold inline-flex items-center gap-1.5"
+                >
+                  <span
+                    id="open-status-dot"
+                    class="w-2 h-2 rounded-full"
+                  ></span>
+                  <span id="open-status-text">Mengecek status...</span>
+                </span>
+              </div>
+              <p class="text-slate-600 text-sm">
+                Garansi pengantaran dan layanan bantuan darurat sesuai jam
+                operasional toko.
+              </p>
+            </div>
+
+            <div
+              class="w-full md:w-auto bg-slate-50 p-4 rounded-2xl border border-slate-200 text-sm space-y-2"
+            >
+              <div class="flex justify-between gap-8 text-slate-700">
+                <span class="font-semibold">Senin - Jumat:</span>
+                <span>08.00 - 21.00 WIB</span>
+              </div>
+              <div class="flex justify-between gap-8 text-slate-700">
+                <span class="font-semibold">Sabtu:</span>
+                <span>08.00 - 22.00 WIB</span>
+              </div>
+              <div class="flex justify-between gap-8 text-slate-700">
+                <span class="font-semibold">Minggu:</span>
+                <span>08.00 - 21.00 WIB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimoni" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="flex flex-col sm:flex-row items-start sm:items-end justify-between mb-12"
+        >
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+              Apa Kata Pelanggan Kami
+            </h2>
+            <p class="text-slate-600 mt-2">
+              Ulasan jujur dari para pengguna yang pernah menyewa di JayaMotor.
+            </p>
+          </div>
+          <div class="flex items-center gap-2 mt-4 sm:mt-0">
+            <button
+              id="testi-prev"
+              aria-label="Sebelumnya"
+              class="w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center transition"
+            >
+              <i data-lucide="chevron-left" class="w-5 h-5"></i>
+            </button>
+            <button
+              id="testi-next"
+              aria-label="Berikutnya"
+              class="w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center transition"
+            >
+              <i data-lucide="chevron-right" class="w-5 h-5"></i>
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="relative overflow-hidden"
+          id="testimonial-carousel-container"
+        >
+          <div
+            id="testimonial-track"
+            class="flex transition-transform duration-500 ease-out"
+          ></div>
+        </div>
+
+        <div id="testi-dots" class="flex justify-center gap-2 mt-8"></div>
+      </div>
+    </section>
+
+    <section id="faq" class="py-20 bg-slate-50 border-t border-slate-200">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+            Pertanyaan yang Sering Diajukan
+          </h2>
+          <p class="text-slate-600 mt-2">
+            Segala informasi dasar yang perlu kamu ketahui sebelum menyewa
+            motor.
+          </p>
+        </div>
+
+        <div id="faq-accordion" class="space-y-4"></div>
+      </div>
+    </section>
+
+    <section id="kontak" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12">
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+            Hubungi Kami
+          </h2>
+          <p class="text-slate-600 mt-2">
+            Kunjungi lokasi kami atau pesan langsung melalui saluran yang
+            tersedia.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5 space-y-6">
+            <div
+              class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200"
+            >
+              <div>
+                <img src="image.png" alt="" class="w-16 h-auto" />
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900">Alamat Utama</h4>
+                <p class="text-sm text-slate-600 mt-1">
+                  Jl. Malioboro No. 123, Danurejan, Kota Yogyakarta, Special
+                  Region of Yogyakarta 55213
+                </p>
+              </div>
+            </div>
+
+            <a
+              href="https://wa.me/6281234567890"
+              target="_blank"
+              class="flex items-start gap-4 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 hover:bg-emerald-100 transition group"
+            >
+              <div class="">
+                <img src="image1.png" alt="" class="w-10 h-auto" />
+              </div>
+              <div>
+                <h4
+                  class="font-bold text-slate-900 group-hover:text-emerald-700"
+                >
+                  WhatsApp
+                </h4>
+                <p class="text-sm text-slate-600 mt-1">
+                  0812-3456-7890 (Respon Cepat)
+                </p>
+              </div>
+            </a>
+
+            <div
+              class="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200"
+            >
+              <div>
+                <img src="image2.png" alt="" class="w-10 h-auto" />
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900">Email Resmi</h4>
+                <p class="text-sm text-slate-600 mt-1">hello@jayamotor.com</p>
+              </div>
+            </div>
+
+            <div class="p-6 bg-slate-900 text-white rounded-2xl space-y-4">
+              <h4 class="font-bold text-lg">Ikuti Media Sosial Kami</h4>
+              <div class="flex items-center gap-4">
+                <a
+                  href="#"
+                  aria-label="Instagram"
+                  class="w-10 h-10 rounded-xl flex items-center justify-center"
+                >
+                  <img src="https://images.icon-icons.com/1584/PNG/512/3721672-instagram_108066.png" alt="" class="w-10 h-auto">
+                </a>
+                <a
+                  href="#"
+                  aria-label="TikTok"
+                   class="w-10 h-10 rounded-xl flex items-center justify-center hover:bg-amber-500 hover:text-slate-900 transition"
+                >
+                 <img src="https://images.icon-icons.com/3007/PNG/512/tiktok_logo_icon_188431.png" alt="" class="w-10 h-auto">
+                </a>
+                <a
+                  href="#"
+                  aria-label="Facebook"
+                  class="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center hover:bg-amber-500 hover:text-slate-900 transition"
+                >
+                  <img src="https://images.icon-icons.com/555/PNG/512/facebook_icon-icons.com_53612.png" alt="" class="w-10 h-auto">
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="lg:col-span-7 h-[420px] rounded-3xl overflow-hidden border border-slate-200 shadow-lg"
+          >
+            <iframe
+              title="Lokasi JayaMotor Yogyakarta"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.9727581788293!2d110.36324217590807!3d-7.792702777341591!2m3!1f0!1f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a5742a15e34b5%3A0x4a4d9ef098862fdf!2sJl.%20Malioboro%2C%20Sleman%2C%20D.I.%20Yogyakarta!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+              class="w-full h-full border-0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-400 py-16 border-t border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800"
+        >
+          <div class="lg:col-span-2 space-y-4">
+            <a
+              href="#home"
+              class="flex items-center gap-2 text-2xl font-black text-white"
+            >
+              <div class="">
+                <img src="https://img.pikbest.com/png-images/20241201/bold-motorcycle-logo-with-sleek-design_11152309.png!bw800" alt="" class="w-10 h-auto">
+              </div>
+              <span>Jaya<span class="text-amber-500">Motor</span></span>
+            </a>
+            <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
+              Solusi rental motor terpercaya untuk menemani setiap perjalanan
+              Anda. Armada siap pakai, bersih, dan bergaransi kenyamanan.
+            </p>
+          </div>
+
+          <div>
+            <h4
+              class="text-white font-bold mb-4 text-sm tracking-wider uppercase"
+            >
+              PERUSAHAAN
+            </h4>
+            <ul class="space-y-2.5 text-sm">
+              <li>
+                <a href="#tentang" class="hover:text-amber-400 transition"
+                  >Tentang Kami</a
+                >
+              </li>
+              <li>
+                <a href="#layanan" class="hover:text-amber-400 transition"
+                  >Layanan</a
+                >
+              </li>
+              <li>
+                <a href="#testimoni" class="hover:text-amber-400 transition"
+                  >Testimoni</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4
+              class="text-white font-bold mb-4 text-sm tracking-wider uppercase"
+            >
+              INFORMASI
+            </h4>
+            <ul class="space-y-2.5 text-sm">
+              <li>
+                <a href="#faq" class="hover:text-amber-400 transition">FAQ</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-amber-400 transition"
+                  >Syarat & Ketentuan</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-amber-400 transition"
+                  >Kebijakan Privasi</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4
+              class="text-white font-bold mb-4 text-sm tracking-wider uppercase"
+            >
+              KONTAK
+            </h4>
+            <ul class="space-y-2.5 text-sm">
+              <li>WhatsApp: 0812-3456-7890</li>
+              <li>Email: hello@jayamotor.com</li>
+              <li>Instagram: @jayamotor</li>
+              <li class="pt-2 text-xs text-slate-500">
+                Buka 08.00 - 21.00 WIB
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4"
+        >
+          <div>© 2026 JayaMotor. All rights reserved.</div>
+          <div>Rental Motor Modern & Profesional</div>
+        </div>
+      </div>
+    </footer>
+
+    <div
+      id="modal-detail"
+      class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300"
+    >
+      <div
+        class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl relative border border-slate-200"
+      >
+        <button
+          onclick="closeDetailModal()"
+          class="absolute top-4 right-4 bg-slate-100 hover:bg-slate-200 text-slate-700 p-2 rounded-full z-10 transition"
+        >
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+        <div id="detail-modal-body" class="p-6 sm:p-8"></div>
+      </div>
+    </div>
+
+    <div
+      id="modal-booking"
+      class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300"
+    >
+      <div
+        class="bg-white rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto shadow-2xl relative border border-slate-200 p-6 sm:p-8"
+      >
+        <button
+          onclick="closeBookingModal()"
+          class="absolute top-4 right-4 bg-slate-100 hover:bg-slate-200 text-slate-700 p-2 rounded-full z-10 transition"
+        >
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+
+        <h3 class="text-2xl font-extrabold text-slate-900 mb-2">
+          Formulir Booking Motor
+        </h3>
+        <p class="text-slate-600 text-sm mb-6">
+          Isi data di bawah ini untuk pemesanan instan via WhatsApp.
+        </p>
+
+        <form
+          id="booking-form"
+          onsubmit="handleBookingSubmit(event)"
+          class="space-y-4"
+        >
+          <div>
+            <label
+              class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1"
+              >Nama Lengkap</label
+            >
+            <input
+              type="text"
+              id="book-name"
+              required
+              placeholder="Contoh: Budi Santoso"
+              class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-amber-500"
+            />
+          </div>
+
+          <div>
+            <label
+              class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1"
+              >Nomor WhatsApp</label
+            >
+            <input
+              type="tel"
+              id="book-phone"
+              required
+              placeholder="08xxxxxxxxxx"
+              class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-amber-500"
+            />
+          </div>
+
+          <div>
+            <label
+              class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1"
+              >Pilih Motor</label
+            >
+            <select
+              id="book-motor"
+              class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-amber-500"
+            ></select>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label
+                class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1"
+                >Tanggal Mulai</label
+              >
+              <input
+                type="date"
+                id="book-start"
+                required
+                class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-3 text-sm focus:outline-none focus:border-amber-500"
+              />
+            </div>
+            <div>
+              <label
+                class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1"
+                >Tanggal Selesai</label
+              >
+              <input
+                type="date"
+                id="book-end"
+                required
+                class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-3 text-sm focus:outline-none focus:border-amber-500"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label
+              class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1"
+              >Durasi Sewa</label
+            >
+            <select
+              id="book-duration"
+              class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-amber-500"
+            >
+              <option value="Per Hari">Per Hari</option>
+              <option value="Per Jam">Per Jam</option>
+            </select>
+          </div>
+
+          <div>
+            <label
+              class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1"
+              >Catatan Tambahan (Opsional)</label
+            >
+            <textarea
+              id="book-notes"
+              rows="2"
+              placeholder="Contoh: Minta diantar ke Stasiun Tugu..."
+              class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-amber-500"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full bg-amber-500 hover:bg-amber-600 text-slate-950 font-extrabold py-3.5 rounded-xl shadow-lg transition mt-2"
+          >
+            Booking Sekarang via WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
